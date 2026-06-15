@@ -1,0 +1,6 @@
+[submodule "ore"]
+	path = ore
+	url = https://github.com/OpenSourceRisk/Engine.git
+[submodule "Engine"]
+	path = Engine
+	url = https://github.com/tatmaca/Engine.git
